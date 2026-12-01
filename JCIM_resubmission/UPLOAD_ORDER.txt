@@ -1,0 +1,10 @@
+JCIM resubmission (ci-2026-04497c) - ACS Paragon Plus upload
+
+File                          Paragon Plus file designation
+1. Manuscript_revised.docx    Manuscript File
+2. Supporting_Information.pdf Supporting Information for Publication
+3. ADCC-CP_code.zip           Supporting Information for Publication
+4. TOC_graphic.png (or .pdf)  Table of Contents (TOC) Graphic
+5. Response_to_Editor.docx    Cover Letter (or paste its text into the response box)
+
+Supporting_Information.docx is the editable source of file 2; do not upload both.
